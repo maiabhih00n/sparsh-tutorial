@@ -1,1 +1,0 @@
-# sparsh-tutorial
